@@ -21,6 +21,7 @@ This curated list collects AI platforms offering **free credits, promotional API
 | **GoRouter** | **$70 credit** | AI API routing | [Get $70](https://gorouter.app/sign-up?aff=dSCY) |
 | **Vyce AI** | **$50 free credit** | AI models & tools | [Get $50](https://vyceai.com/signup?ref=VYCE_KL7B2S) |
 | **Tokenbom** | **Up to $700 reported** | Kimi, GLM, Claude | [Check offer](https://tinyurl.com/5t48tbs2) |
+| **Xingchi API (星驰公益)** | **1,000 credits on signup + 300/day check-in** | GPT models, daily free credits | [Claim free credits](https://xingchiapi.com/register?aff=2UM5BVMRCRQV) |
 
 > ⚠️ **Offer disclaimer:** Credit amounts, model availability, eligibility requirements, expiration dates, and promotional terms can change. Always verify the current offer on the provider's website.
 
@@ -104,6 +105,26 @@ This curated list collects AI platforms offering **free credits, promotional API
 - 🧪 AI tool experimentation
 
 👉 **[Claim Vyce AI credit](https://vyceai.com/signup?ref=VYCE_KL7B2S)**
+
+---
+
+## Xingchi API (星驰公益) — 1,000 Signup Credits + 300/Day Check-In
+
+**Xingchi API** is a community-run free API relay (Chinese-language site) with a daily check-in system.
+
+### Offer
+
+- 🎁 **1,000 credits on signup**
+- 📅 **300 credits every day** for checking in — renewable, not a one-time trial
+- 📈 Tiered usage rebates: the more you use, the more bonus credits you get back
+- 🤖 GPT-family models (including `gpt-6-astra`) via API
+- 💳 No credit card required for the free credits
+
+**Best for:** Developers who want a small daily-renewing free quota for testing and light use.
+
+⚠️ Community relay, not an official provider — don't send sensitive data through it. Link below is a referral link: if you later top up, the referrer earns equal site credits at no extra cost to you. Verified Dec 14, 2026.
+
+👉 **[Claim Xingchi API free credits](https://xingchiapi.com/register?aff=2UM5BVMRCRQV)**
 
 ---
 
@@ -254,6 +275,7 @@ If you are building an **AI SaaS, chatbot, AI agent, RAG application, coding ass
 4. **GoRouter** — AI API routing
 5. **Vyce AI** — AI tools and models
 6. **Tokenbom** — Multiple AI models and promotional credits
+7. **Xingchi API** — 1,000 signup credits + 300/day check-in, no card
 
 ---
 
